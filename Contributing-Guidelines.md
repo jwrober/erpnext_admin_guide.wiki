@@ -1,5 +1,3 @@
-# Contributing Guidelines
-
 * All updates must be in GitHub Markdown.
 * Very few images! This is a technical manual, not a user manual.
 * Follow the formats in section 1.4 Typography.
